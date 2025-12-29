@@ -1,0 +1,17 @@
+[project]
+name = "hid_api"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Turkevich91",email = "vetalturkevich@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "hidapi (==0.15.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
