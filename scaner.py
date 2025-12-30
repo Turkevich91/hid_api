@@ -88,10 +88,10 @@ while True:
             print(f"Status:  {bin(status)} (Hex: {hex(status)})")
 
         print("-" * 30)
-        time.sleep(0.5)  # Чуть замедляемся, чтобы успеть прочитать
+        time.sleep(0.01)  # Чуть замедляемся, чтобы успеть прочитать
     else:
         # Контакта нет — показываем активность в одной строке
         sys.stdout.write(f"\rНет контакта {spinner[spin_idx]}")
         sys.stdout.flush()
         spin_idx = (spin_idx + 1) % len(spinner)
-        time.sleep(0.2)
+        time.sleep(0.01)
